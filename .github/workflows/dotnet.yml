@@ -20,6 +20,7 @@ jobs:
           dotnet csharpier check .
 
   build_and_test:
+    needs: check_formatting
     runs-on: ubuntu-latest
     name: Build and test
     steps:
