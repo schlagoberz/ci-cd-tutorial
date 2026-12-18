@@ -16,4 +16,14 @@ public class UmsatzsteuerRechnerTests
 
         actualBrutto.Should().Be(expectedBrutto);
     }
+
+    [Fact]
+    public void BerechneBrutto_should_throw_new_argument_out_of_range_exception_when_netto_negative()
+    {
+        var rechner = new UmsatzsteuerRechner();
+
+        var action = () => rechner.BerechneBrutto(-1, UmsatzsteuerTyp.Regel);
+
+        action.Should().Throw<ArgumentOutOfRangeException>();
+    }
 }
