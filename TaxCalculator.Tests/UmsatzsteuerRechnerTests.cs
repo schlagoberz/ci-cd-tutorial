@@ -8,7 +8,11 @@ public class UmsatzsteuerRechnerTests
     [InlineData(1, UmsatzsteuerTyp.Null, 1)]
     [InlineData(1, UmsatzsteuerTyp.Ermaessigt, 1.07)]
     [InlineData(1, UmsatzsteuerTyp.Regel, 1.19)]
-    public void BerechneBrutto_should_calculate_correct_brutto_based_on_netto_and_type(double netto, UmsatzsteuerTyp typ, double expectedBrutto)
+    public void BerechneBrutto_should_calculate_correct_brutto_based_on_netto_and_type(
+        double netto,
+        UmsatzsteuerTyp typ,
+        double expectedBrutto
+    )
     {
         var rechner = new UmsatzsteuerRechner();
 

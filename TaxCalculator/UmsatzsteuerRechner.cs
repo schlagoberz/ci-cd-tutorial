@@ -11,7 +11,7 @@ public class UmsatzsteuerRechner
             UmsatzsteuerTyp.Null => 0,
             UmsatzsteuerTyp.Ermaessigt => 0.07,
             UmsatzsteuerTyp.Regel => 0.19,
-            _ => throw new InvalidOperationException("Umsatzsteuertyp unbekannt!")
+            _ => throw new InvalidOperationException("Umsatzsteuertyp unbekannt!"),
         };
 
         return netto * (1 + steuersatz);
