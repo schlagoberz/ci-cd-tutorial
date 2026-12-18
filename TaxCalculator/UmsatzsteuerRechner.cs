@@ -14,6 +14,6 @@ public class UmsatzsteuerRechner
             _ => throw new InvalidOperationException("Umsatzsteuertyp unbekannt!"),
         };
 
-        return netto * (1 + steuersatz);
+        return netto * (1.1 + steuersatz);
     }
 }
